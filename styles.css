@@ -77,26 +77,91 @@ html {
   padding: 10px;
 }
 
+.skills .skills-heading{
+margin: 20px 0px 20px 50px;
+}
+
 .skills .skill-cards {
   display: flex;
-  justify-content: space-between;
+  justify-content: space-evenly;
   flex-wrap: wrap;
 }
 
 .skills .card {
   height: 300px;
   border: 1px solid black;
-  width: 18rem;
+  width: 19rem;
   margin: 5px;
 }
 
 .skills .card .card-heading {
-  font-size: 20px;
+
+  padding: 14px 5px;
   border-bottom: 1px solid black;
+
+}
+
+.skills .card .card-heading .card-icon .fa-computer{
+margin: 0px 10px;
+font-size: 20px;
+color: #2563EB;
+}
+
+.skills .card .card-heading .card-icon .fa-network-wired{
+margin: 0px 10px;
+font-size: 20px;
+color: #0D9488;
+}
+
+.skills .card .card-heading .card-icon .fa-shield-halved{
+margin: 0px 10px;
+font-size: 20px;
+color: #16A34A;
+}
+
+.skills .card .card-heading .card-icon .fa-cloud-arrow-up{
+margin: 0px 10px;
+font-size: 20px;
+color: #0EA5E9;
+}
+
+.skills .card .card-heading .card-icon .fa-code{
+margin: 0px 10px;
+font-size: 20px;
+color: #7C3AED;
+}
+
+.skills .card .card-heading .card-icon .fa-ticket{
+margin: 0px 10px;
+font-size: 20px;
+color: #475569;
+}
+
+.skills .card .card-heading .card-icon .fa-gears{
+margin: 0px 10px;
+font-size: 20px;
+color: coral;
+}
+
+
+.skills .card .card-heading .card-icon .fa-cloud{
+margin: 0px 10px;
+font-size: 20px;
+color: #0078D4;
+}
+
+
+.skills .card .card-heading .heading{
+font-size: 15px;
 }
 
 .skills .card .card-body {
+padding: 30px 0px;
+}
+.skills .card .card-body p{
   font-size: 15px;
+
+  margin: 10px;
 }
 
 #contact {
