@@ -8,6 +8,11 @@ html {
   scroll-behavior: smooth;
 }
 
+a{
+  text-decoration: none;
+  /* color: none; */
+}
+
 .nav {
   display: flex;
   justify-content: space-between;
@@ -183,14 +188,123 @@ html {
 }
 
 #contact {
-  border: 1px solid rgb(0, 8, 255);
-  height: 750px;
+ border-top: 1px solid #000;
+height: 300px;
+margin: 20px;
+/* width: 90vw;  */
+}
+
+#contact .social-contact{
+  display: flex;
+   width: 100%;
+}
+
+#contact .social {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* border: 1px solid rgb(0, 8, 255); */
+}
+
+#contact .social .linkedin .fa-linkedin {
+  margin: 20px;
+  font-size: 50px;
+    color: #0a66c2;
+}
+
+#contact .social .whatsapp .fa-whatsapp {
+  margin: 20px;
+  font-size: 50px;
+   color: #25d366;
+
+}
+#contact .social .phone .fa-phone {
+  margin: 20px;
+  font-size: 50px;
+    color: #008cba;
+}
+#contact .social .instagram .fa-instagram {
+   margin: 20px;
+  font-size: 50px;
+  color: #e4405f;
+}
+
+
+
+
+
+
+#contact .contact-form {
+  /* border: 1px solid rgb(22, 255, 1); */
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+input{
+  height: 40px;
+  padding: 2px;
+  margin-bottom: 10px;
+  width: 300px;
+}
+
+textarea{
+   height: 70px;
+  padding: 2px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+
+
+#contact .contact-form .inputs{
+
+  display: flex;
+  justify-content: space-between;
+}
+
+#contact .social-contact .contact-form .inputs .name-input input {
+  margin-top: 10px;
+
+
+}
+
+#contact .social-contact .contact-form .inputs .email-input {
+  margin-left: 10px;
+
+}
+#contact .social-contact .contact-form .inputs .email-input input {
+  margin-top: 10px;
+
+}
+#contact .social-contact .contact-form  .message-input {
+
+  margin-top: 10px;
+
+}
+#contact .social-contact .contact-form  .message-input textarea {
+
+  margin-top: 10px;
+
+}
+#contact .contact-form {
+  border-left: 1px solid #000;
+}
+
+#contact .contact-form .submit-btn{
+height: 30px;
+width: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 @media (max-width: 400px) {
-.nav h1{
-  font-size: 20px;
-}
+  .nav h1 {
+    font-size: 20px;
+  }
   .hero .head-desc {
     width: 100%;
     margin: auto;
@@ -205,8 +319,8 @@ html {
     font-size: 14px;
   }
 
-  .hero .image{
-  margin: auto;
+  .hero .image {
+    margin: auto;
   }
   .hero .image .img {
     height: 100%;
@@ -217,9 +331,7 @@ html {
     /* display: block; */
   }
 
-.skills .skills-heading {
-
-  font-size: 22px;
-}
-
+  .skills .skills-heading {
+    font-size: 22px;
+  }
 }
