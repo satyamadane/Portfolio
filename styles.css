@@ -32,28 +32,37 @@ html {
 
 .hero {
   display: flex;
-  align-items: center;
+  /* align-items: center; */
+  justify-content: space-between;
+  flex-wrap: wrap-reverse;
   width: 100%;
   height: 100vh;
-  /* margin: 0px 0px 40px 0px; */
-  padding: 50px 40px 200px 30px;
-  border: 1px solid rgb(255, 0, 0);
-}
-
-.hero .heading {
-  margin-bottom: 20px;
-  font-size: 40px;
+  margin: 10px;
+  /* padding: 50px 40px 200px 30px; */
+  /* border: 1px solid rgb(255, 0, 0); */
 }
 
 .hero .head-desc {
+  width: 50%;
   display: flex;
   flex-direction: column;
+  /* align-items:center; */
+  justify-content: center;
+  /* border: 1px solid rgb(255, 0, 0); */
+  padding: 30px;
+}
+.hero .head-desc .heading {
+  margin-bottom: 10px;
+  display: flex;
+  /* justify-content: center; */
+  font-size: 40px;
 }
 
-.hero .desc {
+.hero .head-desc .desc {
   text-align: justify;
   font-size: 20px;
-  margin: 0px 290px 0px 0px;
+  /* align-items: center; */
+  /* margin: 0px 290px 0px 0px; */
 }
 
 .hero .desc .role {
@@ -61,8 +70,12 @@ html {
 }
 
 .hero .image {
-  flex-shrink: 0;
-  padding: 5px 30px 5px 5px;
+  /* border: 1px solid rgb(16, 13, 232); */
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* flex-shrink: 0; */
+  /* padding: 5px 30px 5px 5px; */
 }
 
 .hero .image .img {
@@ -70,16 +83,16 @@ html {
   width: 450px;
   /* border-radius: 50%; */
   object-fit: cover;
-  display: block;
+  /* display: block; */
 }
 
 .skills {
   padding: 10px;
 }
 
-.skills .skills-heading{
-margin: 20px 0px 20px 50px;
-font-c
+.skills .skills-heading {
+  margin: 20px 0px 20px 50px;
+  /* font-c */
 }
 
 .skills .skill-cards {
@@ -98,87 +111,109 @@ font-c
 }
 
 .skills .card .card-heading {
-
   padding: 14px 5px;
   border-bottom: 1px solid black;
-  background-color: #0F3D4A;
-  color: #FFFFFF;
-
+  background-color: #0f3d4a;
+  color: #ffffff;
 }
 
-.skills .card .card-heading .card-icon .fa-computer{
-margin: 0px 10px;
-font-size: 20px;
-color: #2563EB;
+.skills .card .card-heading .card-icon .fa-computer {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #2563eb;
 }
 
-.skills .card .card-heading .card-icon .fa-network-wired{
-margin: 0px 10px;
-font-size: 20px;
-color: #0D9488;
+.skills .card .card-heading .card-icon .fa-network-wired {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #0d9488;
 }
 
-.skills .card .card-heading .card-icon .fa-shield-halved{
-margin: 0px 10px;
-font-size: 20px;
-color: #16A34A;
+.skills .card .card-heading .card-icon .fa-shield-halved {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #16a34a;
 }
 
-.skills .card .card-heading .card-icon .fa-cloud-arrow-up{
-margin: 0px 10px;
-font-size: 20px;
-color: #0EA5E9;
+.skills .card .card-heading .card-icon .fa-cloud-arrow-up {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #0ea5e9;
 }
 
-.skills .card .card-heading .card-icon .fa-code{
-margin: 0px 10px;
-font-size: 20px;
-color: #7C3AED;
+.skills .card .card-heading .card-icon .fa-code {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #7c3aed;
 }
 
-.skills .card .card-heading .card-icon .fa-ticket{
-margin: 0px 10px;
-font-size: 20px;
-color: #475569;
+.skills .card .card-heading .card-icon .fa-ticket {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #475569;
 }
 
-.skills .card .card-heading .card-icon .fa-gears{
-margin: 0px 10px;
-font-size: 20px;
-color: coral;
+.skills .card .card-heading .card-icon .fa-gears {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: coral;
 }
 
-
-.skills .card .card-heading .card-icon .fa-cloud{
-margin: 0px 10px;
-font-size: 20px;
-color: #0078D4;
+.skills .card .card-heading .card-icon .fa-cloud {
+  margin: 0px 10px;
+  font-size: 20px;
+  color: #0078d4;
 }
 
-
-.skills .card .card-heading .heading{
-font-size: 15px;
+.skills .card .card-heading .heading {
+  font-size: 15px;
 }
 
 .skills .card .card-body {
-padding: 30px 0px;
-background-color: #164E63;
-color: #FFFFFF;
-flex: 1;
-
+  padding: 30px 0px;
+  background-color: #164e63;
+  color: #ffffff;
+  flex: 1;
 }
 
-.skills .card .card-body p{
+.skills .card .card-body p {
   font-size: 15px;
 
   margin: 10px;
 }
 
-
-
-
-
 #contact {
   border: 1px solid rgb(0, 8, 255);
   height: 750px;
+}
+
+@media (max-width: 400px) {
+.nav h1{
+  font-size: 20px;
+}
+  .hero .head-desc {
+    width: 100%;
+    margin: auto;
+  }
+  .hero .head-desc .heading {
+    font-size: 29px;
+    display: flex;
+    justify-content: center;
+  }
+  .hero .head-desc .desc {
+    margin: 20px 0px 0px 0px;
+    font-size: 14px;
+  }
+
+  .hero .image{
+  margin: auto;
+  }
+  .hero .image .img {
+    height: 100%;
+    width: 100%;
+    margin-top: 90px !important;
+    /* border-radius: 50%; */
+    /* object-fit: cover; */
+    /* display: block; */
+  }
 }
