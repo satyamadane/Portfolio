@@ -101,7 +101,7 @@ html {
   flex-wrap: wrap;
 }
 
-.skills .card {
+.skills .skill-cards .card {
   height: 300px;
   border: 1px solid black;
   width: 19rem;
@@ -216,4 +216,10 @@ html {
     /* object-fit: cover; */
     /* display: block; */
   }
+
+.skills .skills-heading {
+
+  font-size: 22px;
+}
+
 }
