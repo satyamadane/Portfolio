@@ -166,26 +166,105 @@
         <div class="phone"><i class="fa-solid fa-phone "></i></div>
       </div>
       <div class="contact-form">
-        <form>
-         <div class="inputs">
-           <div class="name-input">
-            <label for="fname">Name</label><br />
-          <input type="text" id="fname" name="fname" value="John" class="input" />
-           </div>
-          <div class="email-input">
-            <label for="lname">Email</label><br />
-          <input type="email" id="leamil" name="email" value="Doe" />
-          </div>
-         </div>
-         <div class="message-input">
-           <label for="lname">Message</label><br />
-          <textarea type="text" id="lname" name="message" ></textarea>
-         </div>
-         <button class="submit-btn">Submit</button>
-        </form>
+       
+<form id="contact-form">
+
+  <div class="inputs">
+
+    <div class="name-input">
+      <label for="fname">Name</label><br />
+      <input
+        type="text"
+        id="fname"
+        name="name"
+        class="input"
+        required
+      />
+    </div>
+
+    <div class="email-input">
+      <label for="email">Email</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+      />
+    </div>
+
+  </div>
+
+  <div class="message-input">
+    <label for="message">Message</label><br />
+    <textarea
+      id="message"
+      name="message"
+      required
+    ></textarea>
+  </div>
+
+  <p id="form-status"></p>
+
+  <button type="submit" class="submit-btn">
+    Submit
+  </button>
+
+</form>
+
       </div>
       </div>
       
     </div>
+
+
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+  const publickey= "PMynPWpq-QDAU3Gdm"
+  const privatekey= "Jm_o6ncHOqRrtnOBHqs5j"
+  const  templateid ="template_h1c4rbr"
+const serviceid ="service_pai1wdo"
+ emailjs.init({
+    publicKey: publickey
+  });
+
+  document.getElementById("contact-form")
+    .addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      const status = document.getElementById("form-status");
+      const button = this.querySelector(".submit-btn");
+
+      status.innerText = "Sending...";
+      button.disabled = true;
+
+      emailjs.sendForm(
+        serviceid,
+        templateid,
+        this
+      )
+      .then(() => {
+
+        status.innerText = "Message sent successfully!";
+        this.reset();
+
+      })
+      .catch((error) => {
+
+        status.innerText = "Failed to send message.";
+        console.error(error);
+
+      })
+      .finally(() => {
+
+        button.disabled = false;
+
+      });
+
+    });
+</script>
+
   </body>
 </html>
