@@ -344,6 +344,7 @@ textarea {
     width: 80%;
     margin-top: 10px !important;
     max-width: 280px; margin: 0 auto;
+  border :1px solid red;
     /* border-radius: 50%; */
     object-fit: contain;
     /* display: block; */
