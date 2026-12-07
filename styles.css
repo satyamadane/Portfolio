@@ -340,11 +340,11 @@ textarea {
   .hero  .mobile-image {
     display: block;
     /* background-image: "/Satyam6.png"; */
-    height: 80vh;
+    height: 100vh;
     width: 80%;
     margin-top: -60px !important;
     max-width: 280px; margin: 0 auto;
-  border :1px solid red;
+  /* border :1px solid red; */
     /* border-radius: 50%; */
     object-fit: contain;
     /* display: block; */
