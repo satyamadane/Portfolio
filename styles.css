@@ -59,13 +59,15 @@ a {
   /* padding: 50px 40px 200px 30px; */
   /* border: 1px solid rgb(255, 0, 0); */
 }
-
-.hero img{
-  height: 100vh;
+   .hero  .desktop-image {
+    display: block;
+     height: 100vh;
   width: 100vw;
   object-fit: contain;
-
-}
+   }
+  .hero  .mobile-image {
+  display: none;
+  }
 
 .hero .head-desc {
   width: 50%;
@@ -330,11 +332,18 @@ textarea {
 
   .hero .image {
     margin: auto;
+    
   }
-  .hero .image .img {
+   .hero  .desktop-image {
+    display: none;
+   }
+  .hero  .mobile-image {
+    display: block;
+    /* background-image: "/Satyam6.png"; */
     height: 100%;
     width: 100%;
     margin-top: 90px !important;
+    max-width: 380px; margin: 0 auto;
     /* border-radius: 50%; */
     /* object-fit: cover; */
     /* display: block; */
