@@ -341,11 +341,11 @@ textarea {
     display: block;
     /* background-image: "/Satyam6.png"; */
     height: 100%;
-    width: 100%;
+    width: 80%;
     margin-top: 90px !important;
-    max-width: 380px; margin: 0 auto;
+    max-width: 280px; margin: 0 auto;
     /* border-radius: 50%; */
-    /* object-fit: cover; */
+    object-fit: contain;
     /* display: block; */
   }
 
